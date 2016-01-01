@@ -6,7 +6,4 @@ The repository contains a class called botclass.php. This is a class in php(obvi
 
 I have already created one bot the movie bot(@ezmoviebot). It fetches data about the movie from imdb and displays the plot and rating to the user. Additionally you can search for episodes of a particular tv show. 
 
-Work that needs to be done:
-* Define custom constructors in botclass
-* Line breaks need to be added
   
